@@ -1,0 +1,4 @@
+node_modules
+build/*
+!build/KxTonCurve_KxTonCurve.code.boc
+!build/KxTonCurve_KxTonWallet.code.boc

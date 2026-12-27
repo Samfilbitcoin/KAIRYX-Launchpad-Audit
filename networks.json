@@ -1,0 +1,177 @@
+{
+ "_note": "DEX_FACTORY and WETH per network for script/Deploy.s.sol, checked on-chain 2026-11-26 (router.factory(), router.WETH()). FEE_WALLET (EVM) = 0x00D0E58C1ec681b22896Db685B5BcEDFc628815f. VIRTUAL_NATIVE is set per network before deploy.",
+ "mainnet": {
+  "bnb": {
+   "chainId": 56,
+   "dex": "PancakeSwap V2",
+   "factory": "0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73",
+   "wrappedNative": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+   "virtualNative": "4.77"
+  },
+  "base": {
+   "chainId": 8453,
+   "dex": "Uniswap V2",
+   "factory": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
+   "wrappedNative": "0x4200000000000000000000000000000000000006",
+   "virtualNative": "1.45"
+  },
+  "eth": {
+   "chainId": 1,
+   "dex": "Uniswap V2",
+   "factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+   "wrappedNative": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "virtualNative": "1.45"
+  },
+  "arb": {
+   "chainId": 42161,
+   "dex": "Uniswap V2",
+   "factory": "0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9",
+   "wrappedNative": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+   "virtualNative": "1.45"
+  },
+  "pol": {
+   "chainId": 137,
+   "dex": "QuickSwap V2",
+   "factory": "0x5757371414417b8C6CAad45bAeF941aBc7d3Ab32",
+   "wrappedNative": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+   "virtualNative": "34577"
+  },
+  "avax": {
+   "chainId": 43114,
+   "dex": "LFJ V1",
+   "factory": "0x9Ad6C38BE94206cA50bb0d90783181662f0Cfa10",
+   "wrappedNative": "0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7",
+   "virtualNative": "372"
+  },
+  "op": {
+   "chainId": 10,
+   "dex": "Uniswap V2",
+   "factory": "0x0c3c1c532F1e39EdF36BE9Fe0bE1410313E074Bf",
+   "wrappedNative": "0x4200000000000000000000000000000000000006",
+   "virtualNative": "1.45"
+  },
+  "linea": {
+   "chainId": 59144,
+   "dex": "Uniswap V2",
+   "factory": "0x114A43DF6C5f54EBB8A9d70Cd1951D3dD68004c7",
+   "wrappedNative": "0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f",
+   "virtualNative": "1.45"
+  },
+  "mnt": {
+   "chainId": 5000,
+   "dex": "Merchant Moe (MoeFactory, classic)",
+   "factory": "0x5bEf015CA9424A7C07B68490616a4C1F094BEdEc",
+   "wrappedNative": "0x78c1b0C915c4FAA5FffA6CAbf0219DA63d7f4cb8",
+   "virtualNative": "9287"
+  },
+  "hood": {
+   "chainId": 4663,
+   "dex": "Uniswap V2",
+   "factory": "0x8bcEaA40B9AcdfAedF85AdF4FF01F5Ad6517937f",
+   "wrappedNative": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+   "virtualNative": "1.45"
+  },
+  "sonic": {
+   "chainId": 146,
+   "dex": "SpookySwap V2",
+   "factory": "0xEE4bC42157cf65291Ba2FE839AE127e3Cc76f741",
+   "wrappedNative": "0x039e2fB66102314Ce7b64Ce5Ce3E5183bc94aD38",
+   "virtualNative": "87646"
+  },
+  "uni": {
+   "chainId": 130,
+   "dex": "Uniswap V2",
+   "factory": "0x1F98400000000000000000000000000000000002",
+   "wrappedNative": "0x4200000000000000000000000000000000000006",
+   "virtualNative": "1.45"
+  },
+  "mon": {
+   "chainId": 143,
+   "dex": "Uniswap V2",
+   "factory": "0x182a927119D56008d921126764bF884221b10f59",
+   "wrappedNative": "0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A",
+   "virtualNative": "306887"
+  },
+  "sei": {
+   "chainId": 1329,
+   "dex": "DragonSwap V1",
+   "factory": "0x71f6b49ae1558357bBb5A6074f1143c46cBcA03d",
+   "wrappedNative": "0xE30feDd158A2e3b13e9badaeABaFc5516e95e8C7",
+   "virtualNative": "70773"
+  },
+  "bera": {
+   "chainId": 80094,
+   "dex": "Kodiak V2",
+   "factory": "0x5e705e184d233ff2a7cb1553793464a9d0c3028f",
+   "wrappedNative": "0x6969696969696969696969696969696969696969",
+   "virtualNative": "31795"
+  },
+  "scr": {
+   "chainId": 534352,
+   "dex": "SushiSwap V2",
+   "factory": "0xB45e53277a7e0F1D35f2a77160e91e25507f1763",
+   "wrappedNative": "0x5300000000000000000000000000000000000004",
+   "virtualNative": "1.45"
+  },
+  "celo": {
+   "chainId": 42220,
+   "dex": "Ubeswap V2",
+   "factory": "0x62d5b84bE28a183aBB507E125B384122D2C25fAE",
+   "wrappedNative": "0x471EcE3750Da237f93B8E339c536989b8978a438",
+   "virtualNative": "43723"
+  }
+ },
+ "testnet": {
+  "bnb": {
+   "chainId": 97,
+   "dex": "PancakeSwap V2",
+   "factory": "0x6725F303b657a9451d8BA641348b6761A6CC7a17",
+   "wrappedNative": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd"
+  },
+  "eth": {
+   "chainId": 11155111,
+   "dex": "Uniswap V2",
+   "factory": "0xF62c03E08ada871A0bEb309762E260a7a6a880E6",
+   "wrappedNative": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14"
+  },
+  "uni": {
+   "chainId": 1301,
+   "dex": "Uniswap V2",
+   "factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+   "wrappedNative": "0x4200000000000000000000000000000000000006"
+  },
+  "avax": {
+   "chainId": 43113,
+   "dex": "LFJ V1",
+   "factory": "0xF5c7d9733e5f53abCC1695820c4818C59B457C2C",
+   "wrappedNative": "0xd00ae08403B9bbb9124bB305C09058E32C39A48c"
+  },
+  "sei": {
+   "chainId": 1328,
+   "dex": "DragonSwap V1",
+   "factory": "0xeE6Ad607238f8d2C63767245d78520F06c303D31",
+   "wrappedNative": "0xF8EB55EC97B59d91fe9E91A1d61147e0d2A7b6F7"
+  }
+ },
+ "tron": {
+  "mainnet": {
+   "dex": "SunSwap V2",
+   "factory": "TKWJdrQkqHisa1X8HUdHEfREvTzw4pMAaY",
+   "wrappedNative": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR",
+   "feeWallet": "TLJvtYcgYfUwLChDfgyH6i4kZcakdqaqYu"
+  },
+  "nile": {
+   "dex": "SunSwap V2",
+   "factory": "THomLGMLhAjMecQf9FQjbZ8a1RtwsZLrGE",
+   "wrappedNative": "TYsbWxNnyTgsZaTFaue9hqpxkU3Fkco94a"
+  },
+  "virtualNative": 7633
+ },
+ "curveTarget": {
+  "_note": "Target: migrate after about $6,000 net raised (raised = 2.8335 x virtualNative; market cap at migration about $29k). virtualNative values updated 2026-12-14 from Finnhub/Binance spot prices that day (BNB 443.69, ETH 1460.91, POL 0.06124, AVAX 5.699, MNT ~0.228, S 0.02416, MON ~0.0069, SEI 0.02992, BERA 0.0666, CELO 0.04843, TRX 0.2774, SOL 57.21, TON ~0.77 USD). Prices move: RE-CHECK and recompute virtualNative = 6000/(2.8335*price) on the day of each deploy. Solana/TON values are constants in their programs; changing them changes program/code hash. The platform deposits nothing.",
+  "usdRaised": 6000,
+  "sol": 37,
+  "ton": 2750
+ },
+ "_verification": "DEX factory/wrapped-native addresses were checked on-chain 2026-11-26 (router.factory(), router.WETH()). Re-verified against official Uniswap v2 deployment docs 2026-12-14: eth, base, arb, op, linea, uni factories match. BNB PancakeSwap V2 factory/WBNB verified in phase 2 (2026-12-14). NOT re-verified against official docs yet (on-chain check from 2026-11-26 only; re-verify before deploying): pol, avax, mnt, hood, sonic, mon, sei, bera, scr, celo, tron. Do not deploy to a network whose factory/wrapped-native has not been re-verified."
+}

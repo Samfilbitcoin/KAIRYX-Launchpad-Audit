@@ -1,0 +1,1 @@
+{ "private": true, "type": "commonjs", "scripts": { "build": "tact --config tact.config.json", "test": "jest" }, "devDependencies": { "@tact-lang/compiler": "1.6.13", "@ton/sandbox": "*", "@ton/core": "*", "@ton/ton": "*", "@ton/crypto": "*", "@ton/test-utils": "*", "jest": "*", "ts-jest": "*", "typescript": "*", "@types/jest": "*" } }

@@ -1,0 +1,1 @@
+{ "projects": [ { "name": "KxTonCurve", "path": "./contracts/curve.tact", "output": "./build", "options": { "debug": false } } ] }

@@ -1,0 +1,1 @@
+{ "private": true, "type": "commonjs", "scripts": { "build": "cargo build --release --target sbpf-solana-solana", "fixtures": "node tests/dump.cjs", "test": "node --test tests/curve.test.cjs" }, "devDependencies": { "litesvm": "0.8.0", "@solana/web3.js": "^1.98.4", "@solana/spl-token": "^0.4.9" } }

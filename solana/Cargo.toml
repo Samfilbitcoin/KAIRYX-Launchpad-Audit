@@ -1,0 +1,20 @@
+[package]
+name = "kx_sol_curve"
+version = "0.1.0"
+edition = "2021"
+description = "KAIRYX Launchpad bonding curve on Solana (free creation, 1% buy/sell/migration fee, Raydium CPMM migration, LP burned)"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = "0.9"
+pinocchio-system = "0.3"
+pinocchio-token = "0.4"
+pinocchio-pubkey = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+overflow-checks = true

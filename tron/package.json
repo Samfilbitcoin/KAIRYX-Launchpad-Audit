@@ -1,0 +1,1 @@
+{ "private": true, "scripts": { "sync": "mkdir -p contracts && cp ../src/*.sol contracts/ && sed -i 's/pragma solidity 0.8.24;/pragma solidity ^0.8.24;/' contracts/*.sol", "build": "npm run sync && tronbox compile" }, "devDependencies": { "tronbox": "4.12.0" } }
